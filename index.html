@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHFI v11 Study Materials — Free Practice Tests</title>
+<meta name="description" content="Free online practice tests for CHFI v11 aspirants. A simple, free, independent study companion. Not affiliated with or endorsed by EC-Council.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <h1 class="brand">CHFI v11 Study Materials</h1>
+    <p class="sub">A Simple and Free Companion for Serious Aspirants</p>
+    <p class="motto">Jñāna Dāna — The Gift of Knowledge</p>
+    <span class="badge-free">Free</span>
+    <p class="tm">An independent, unofficial study companion. Not affiliated with or endorsed by EC-Council. CHFI is a trademark of EC-Council.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="card">
+      <p class="eyebrow">About</p>
+      <h2 class="sec">A free companion for your CHFI v11 study</h2>
+      <p class="lead">This is a free study companion: a book you can download and read, and
+      free online practice tests you can take right here in your browser. There is no sign-up,
+      no payment and no catch. Every question shows you the correct answer and a short
+      explanation the moment you answer.</p>
+      <p><span class="pill">These are our own practice questions, not real exam questions.</span></p>
+      <p style="margin-top:18px"><a class="btn" href="#practice" id="go-practice">Start practice tests →</a></p>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <p class="eyebrow">Download</p>
+      <h2 class="sec">The free PDF book</h2>
+      <p class="lead">The full book (1,246 pages) as a single PDF. Pick whichever link works for you —
+      they are the same file.</p>
+      <div class="dl" id="downloads"><!-- filled by app.js --></div>
+      <p class="note" id="dl-note" style="margin-top:12px"></p>
+    </div>
+  </section>
+
+  <!-- PRACTICE PICKER -->
+  <section id="practice" class="hidden">
+    <div class="card">
+      <p class="eyebrow">Practice tests</p>
+      <h2 class="sec">Choose a topic</h2>
+      <p class="lead">Each test is a set of multiple-choice questions on one topic. Answer, see the
+      result and the explanation at once, and move to the next. You can stop any time.</p>
+      <div class="opts-row">
+        <label class="check"><input type="checkbox" id="shuffle"> Shuffle the question order</label>
+      </div>
+      <p style="margin-top:14px"><button class="btn block" id="all-parts">All topics together (1,287 questions)</button></p>
+      <div class="grid" id="parts"><!-- filled by app.js --></div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="hidden">
+    <div class="card">
+      <div class="qbar">
+        <div class="meta" id="q-topic"></div>
+        <div class="meta"><span id="q-pos"></span> · Score <span id="q-score">0</span></div>
+      </div>
+      <div class="progress"><i id="q-prog"></i></div>
+      <h2 class="qtext" id="q-text"></h2>
+      <p class="qsub" id="q-sub">Our own practice question, not a real exam question.</p>
+      <div class="answers" id="q-answers" role="group" aria-label="Answer choices"></div>
+      <div id="q-feedback" class="hidden">
+        <p class="verdict" id="q-verdict" aria-live="polite"></p>
+        <div class="explain" id="q-explain"></div>
+      </div>
+      <div class="qnav">
+        <button class="btn ghost" id="q-end">End test</button>
+        <button class="btn hidden" id="q-next">Next question →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" class="hidden">
+    <div class="card">
+      <p class="eyebrow">Result</p>
+      <h2 class="sec" id="r-head"></h2>
+      <p class="score" id="r-score"></p>
+      <p class="lead" id="r-line"></p>
+      <div class="qnav" style="justify-content:flex-start">
+        <button class="btn" id="r-again">Try this test again</button>
+        <button class="btn ghost" id="r-other">Choose another topic</button>
+      </div>
+      <h3 style="margin-top:22px;font-family:var(--serif)">Review</h3>
+      <div class="review" id="r-review"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <h3>About this book</h3>
+    <p class="ai">All material was written with AI. Most chapters and all supplements went through a
+    separate AI review, with the mistakes found fixed, followed by a text check. The earliest chapters
+    did not have a formal separate review. No certified forensic examiner has reviewed this book.
+    Please report errors.</p>
+    <p>The people and companies in the book's story are invented.</p>
+
+    <h3 style="margin-top:18px">Report an error</h3>
+    <p>Found a mistake? Please write to
+      <a href="mailto:The.Anonymous.Compiler@gmail.com">The.Anonymous.Compiler@gmail.com</a>.
+      Reporters are thanked by name only if they agree.</p>
+
+    <h3 style="margin-top:18px">Licence</h3>
+    <p>Licensed under <strong>CC BY-NC-ND 4.0</strong>: anyone may share exact, unchanged copies
+    freely, with credit; no selling; no changed versions (translations and other changes only with
+    permission, asked by email). Trademarks are not licensed by it.</p>
+    <p>If you see this book being sold, or published under another name, please tell us by sending your
+    communication to the email ID
+    <a href="mailto:The.Anonymous.Compiler@gmail.com">The.Anonymous.Compiler@gmail.com</a>.</p>
+
+    <p style="margin-top:18px">Compiled by The Anonymous Compiler
+      (contact email ID: <a href="mailto:The.Anonymous.Compiler@gmail.com">The.Anonymous.Compiler@gmail.com</a>).</p>
+
+    <div class="disc">Not affiliated with or endorsed by EC-Council. CHFI is a trademark of
+    EC-Council. The practice questions here are our own; they are not real exam questions.</div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
