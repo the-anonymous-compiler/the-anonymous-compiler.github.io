@@ -4,14 +4,14 @@
 /* ---- Download links: fill these in once hosting is live (Stage 3) ----
    Leave a value as "" and its button shows "link coming soon". */
 const DOWNLOADS = {
-  archive:    "",   // Internet Archive item page / PDF link
-  github:     "",   // GitHub Pages copy of the PDF
-  cloudflare: ""    // Cloudflare Pages copy of the PDF
+  archive:    "https://archive.org/download/the-anonymous-compiler-study-materials/CHFI_v11_Study_Materials_v1.0_06Dec2026.pdf",
+  github:     "https://the-anonymous-compiler.github.io/CHFI_v11_Study_Materials_v1.0_06Dec2026.pdf",
+  cloudflare: "https://the-anonymous-compiler.pages.dev/CHFI_v11_Study_Materials_v1.0_06Dec2026.pdf"
 };
 const DL_LABELS = {
   archive:    ["Internet Archive", "archive.org — permanent copy"],
   github:     ["GitHub (main site)", "the-anonymous-compiler.github.io"],
-  cloudflare: ["Cloudflare (mirror)", "backup copy"]
+  cloudflare: ["Cloudflare (mirror)", "the-anonymous-compiler.pages.dev"]
 };
 
 const $ = (id) => document.getElementById(id);
